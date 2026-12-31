@@ -17,6 +17,7 @@ return Application::configure(basePath: dirname(__DIR__))
 
         // Admin yang sudah login dan membuka halaman login diarahkan ke daftar startup
         $middleware->redirectUsersTo(fn () => route('admin.startups.index'));
+        $middleware->trustProxies(at: '*');
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(
