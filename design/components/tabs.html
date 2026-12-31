@@ -1,0 +1,87 @@
+<!-- Exported from Stitch Design System: STBN Portal - Design System -->
+<!-- Component: Tabs (Navigation) -->
+<!-- Variant: Horizontal -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: tabs-horizontal -->
+      <div
+        data-component-id="tabs-horizontal"
+        data-component-type="tabs"
+        data-component-variant="horizontal"
+        class="w-full"
+      >
+        <div role="tablist" aria-label="Kategori startup" class="flex flex-wrap items-center gap-gutter-sm">
+          <button
+            role="tab"
+            id="tab-semua"
+            aria-selected="true"
+            aria-controls="panel-semua"
+            tabindex="0"
+            class="px-4 py-2 rounded-full bg-emerald-green text-on-emerald-green font-label transition-colors duration-state-change"
+          >
+            <span data-design-text-token="label-lg">Semua</span>
+          </button>
+          <button
+            role="tab"
+            id="tab-kuliner"
+            aria-selected="false"
+            aria-controls="panel-kuliner"
+            tabindex="-1"
+            class="px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-emerald-green hover:text-emerald-green font-label transition-colors duration-state-change"
+          >
+            <span data-design-text-token="label-lg">Kuliner</span>
+          </button>
+        </div>
+
+        <div
+          role="tabpanel"
+          id="panel-semua"
+          aria-labelledby="tab-semua"
+          tabindex="0"
+          class="mt-gutter-md"
+        >
+        </div>
+      </div>
+    </div>
+
+<!-- Variant: With Icon -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: tabs-with-icon -->
+      <div
+        data-component-id="tabs-with-icon"
+        data-component-type="tabs"
+        data-component-variant="with-icon"
+      >
+        <div role="tablist" aria-label="Tampilan inkubator" class="flex flex-wrap items-center gap-gutter-sm">
+          <button
+            role="tab"
+            id="tab-grid"
+            aria-selected="true"
+            aria-controls="panel-grid"
+            tabindex="0"
+            class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-emerald-green text-on-emerald-green font-label"
+          >
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="label-lg">Katalog</span>
+          </button>
+          <button
+            role="tab"
+            id="tab-list"
+            aria-selected="false"
+            aria-controls="panel-list"
+            tabindex="-1"
+            class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label"
+          >
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_list</span>
+            <span data-design-text-token="label-lg">Ringkasan</span>
+          </button>
+        </div>
+
+        <div
+          role="tabpanel"
+          id="panel-grid"
+          aria-labelledby="tab-grid"
+          tabindex="0"
+        >
+        </div>
+      </div>
+    </div>

@@ -1,0 +1,90 @@
+<!-- Exported from Stitch Design System: STBN Portal - Design System -->
+<!-- Component: Modal (Containment) -->
+<!-- Variant: Standard -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: modal-standard -->
+      <dialog
+        data-component-id="modal-standard"
+        data-component-type="modal"
+        data-component-variant="standard"
+        aria-labelledby="modal-standard-01-title"
+        aria-describedby="modal-standard-01-desc modal-standard-01-body"
+        class="w-full max-w-2xl rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-xl backdrop:bg-forest-green/60"
+      >
+        <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-light-outline-variant">
+          <div>
+            <h2 id="modal-standard-01-title" class="font-title text-title-lg text-forest-green" data-design-text-token="title-lg">Detail Startup</h2>
+            <p id="modal-standard-01-desc" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Informasi produk dan tim pendiri Inkubator Bisnis STBN.</p>
+          </div>
+          <button type="button" aria-label="Tutup dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <div id="modal-standard-01-body" class="p-gutter-lg">
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Konten detail startup ditampilkan di sini.</p>
+        </div>
+
+        <footer class="flex items-center justify-end gap-gutter-sm p-gutter-lg border-t border-light-outline-variant bg-light-surface">
+          <button type="button" class="px-gutter-md py-2.5 rounded border border-light-outline-variant text-light-on-surface font-label hover:bg-light-surface-container-low">
+            <span data-design-text-token="label-lg">Tutup</span>
+          </button>
+          <button type="button" class="px-gutter-lg py-2.5 rounded bg-emerald-green text-on-emerald-green font-label hover:bg-on-emerald-tint">
+            <span data-design-text-token="label-lg">Kunjungi Demo Produk</span>
+          </button>
+        </footer>
+      </dialog>
+    </div>
+
+<!-- Variant: Alert -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: modal-alert -->
+      <dialog
+        role="alertdialog"
+        data-component-id="modal-alert"
+        data-component-type="modal"
+        data-component-variant="alert"
+        aria-labelledby="modal-alert-01-title"
+        aria-describedby="modal-alert-01-body"
+        class="w-full max-w-md rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-lg shadow-xl"
+      >
+        <header class="mb-gutter-sm">
+          <h2 id="modal-alert-01-title" class="font-title text-title-lg text-forest-green" data-design-text-token="title-lg">Konfirmasi</h2>
+        </header>
+
+        <div id="modal-alert-01-body" class="mb-gutter-lg">
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lanjutkan membuka tautan demo eksternal?</p>
+        </div>
+
+        <footer class="flex items-center justify-end gap-gutter-sm">
+          <button type="button" class="px-gutter-md py-2 rounded border border-light-outline-variant text-light-on-surface font-label">
+            <span data-design-text-token="label-lg">Batal</span>
+          </button>
+          <button type="button" class="px-gutter-md py-2 rounded bg-emerald-green text-on-emerald-green font-label">
+            <span data-design-text-token="label-lg">Lanjutkan</span>
+          </button>
+        </footer>
+      </dialog>
+    </div>
+
+<!-- Variant: Drawer -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: modal-drawer -->
+      <dialog
+        data-component-id="modal-drawer"
+        data-component-type="modal"
+        data-component-variant="drawer"
+        aria-labelledby="modal-drawer-01-title"
+        class="w-80 max-w-full rounded-l-lg bg-light-surface-container-lowest text-light-on-surface p-gutter-lg shadow-xl"
+      >
+        <header class="flex items-center justify-between mb-gutter-lg">
+          <h2 id="modal-drawer-01-title" class="font-title text-title-lg text-forest-green" data-design-text-token="title-lg">Navigasi STBN</h2>
+          <button type="button" aria-label="Tutup navigasi" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <nav class="flex flex-col gap-gutter-sm">
+        </nav>
+      </dialog>
+    </div>

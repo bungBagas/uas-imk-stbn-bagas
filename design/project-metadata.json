@@ -1,0 +1,42 @@
+{
+  "project": {
+    "id": "4251953020138783858",
+    "name": "projects/4251953020138783858",
+    "title": "Portal Kampus Inkubator STBN",
+    "visibility": "PRIVATE",
+    "projectType": "DESIGN_V2",
+    "createTime": "2026-12-30T15:15:08.872350Z",
+    "updateTime": "2026-12-30T16:30:51.764369Z",
+    "designSystem": {
+      "id": "node_17776814408671456999",
+      "sourceAsset": "assets/canvas_node_node_17776814408671456999",
+      "displayName": "STBN Portal - Design System"
+    }
+  },
+  "screens": [
+    {
+      "id": "node_7393994037183708298",
+      "name": "projects/4251953020138783858/screens/node_7393994037183708298",
+      "title": "Portal STBN — Inkubator Bisnis Mahasiswa",
+      "deviceType": "DESKTOP",
+      "screenType": "DESIGN",
+      "width": 1366,
+      "height": 5666,
+      "htmlResource": "projects/4251953020138783858/files/node_7393994037183708298",
+      "exportedFile": "design/portal-stbn-desktop.html",
+      "exportStatus": "exported"
+    },
+    {
+      "id": "node_10061725991548125685",
+      "name": "projects/4251953020138783858/screens/node_10061725991548125685",
+      "title": "Portal STBN — Mobile (360px)",
+      "deviceType": "MOBILE",
+      "screenType": "DESIGN",
+      "width": 390,
+      "height": 11913,
+      "htmlResource": "projects/4251953020138783858/files/node_10061725991548125685",
+      "exportedFile": "design/portal-stbn-mobile.html",
+      "exportStatus": "exported"
+    }
+  ]
+}
