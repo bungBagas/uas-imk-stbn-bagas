@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+api-key.txt
+mcp.json
+.mcp.json
+vendor/
+node_modules/
