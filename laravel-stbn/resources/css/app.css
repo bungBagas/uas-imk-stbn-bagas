@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@source '../views/**/*.blade.php';
+@source '../js/**/*.js';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    /* Tipografi: Plus Jakarta Sans untuk judul/label, Inter untuk isi */
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+    /* Palet hijau STBN sesuai AGENTS.md & design tokens */
+    --color-forest: #064e3b;
+    --color-emerald: #0d7a5f;
+    --color-emerald-bright: #059669;
+    --color-mint: #ecfdf5;
+    --color-sage: #d1fae5;
+    --color-sagemid: #a7f3d0;
+    --color-ink: #0f291e;
+    --color-slateink: #334155;
+    --color-gold: #d4a037;
+    --color-goldsoft: #fef3c7;
+    --color-goldink: #271900;
+    --color-line: #bce3d2;
+
+    --shadow-soft: 0 2px 10px rgba(6, 78, 59, 0.06);
+    --shadow-lift: 0 10px 24px rgba(6, 78, 59, 0.1);
+}
+
+@layer base {
+    body {
+        font-family: var(--font-body);
+    }
+}
+
+/* Sembunyikan elemen Alpine sebelum inisialisasi selesai */
+[x-cloak] {
+    display: none !important;
+}
